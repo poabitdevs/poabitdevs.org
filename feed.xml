@@ -1,4 +1,41 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.0">Jekyll</generator><link href="https://poabitdevs.org/feed.xml" rel="self" type="application/atom+xml" /><link href="https://poabitdevs.org/" rel="alternate" type="text/html" /><updated>2026-11-24T00:55:53+00:00</updated><id>https://poabitdevs.org/feed.xml</id><title type="html">Porto Alegre BitDevs</title><subtitle>BitDevs é uma comunidade para aqueles interessados em discutir e participar na pesquisa e desenvolvimento do Bitcoin e protocolos relacionados.</subtitle><entry><title type="html">Seminário Socrático 019</title><link href="https://poabitdevs.org/2026-11-25-socratic-seminar-019" rel="alternate" type="text/html" title="Seminário Socrático 019" /><published>2026-11-25T00:00:00+00:00</published><updated>2026-11-25T00:00:00+00:00</updated><id>https://poabitdevs.org/socratic-seminar-019</id><content type="html" xml:base="https://poabitdevs.org/2026-11-25-socratic-seminar-019">&lt;h2 id=&quot;avisos&quot;&gt;Avisos&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.2.0">Jekyll</generator><link href="https://poabitdevs.org/feed.xml" rel="self" type="application/atom+xml" /><link href="https://poabitdevs.org/" rel="alternate" type="text/html" /><updated>2026-12-11T23:38:04+00:00</updated><id>https://poabitdevs.org/feed.xml</id><title type="html">Porto Alegre BitDevs</title><subtitle>BitDevs é uma comunidade para aqueles interessados em discutir e participar na pesquisa e desenvolvimento do Bitcoin e protocolos relacionados.</subtitle><entry><title type="html">Seminário Socrático 020</title><link href="https://poabitdevs.org/2026-12-16-socratic-seminar-020" rel="alternate" type="text/html" title="Seminário Socrático 020" /><published>2026-12-16T00:00:00+00:00</published><updated>2026-12-16T00:00:00+00:00</updated><id>https://poabitdevs.org/socratic-seminar-020</id><content type="html" xml:base="https://poabitdevs.org/2026-12-16-socratic-seminar-020">&lt;h2 id=&quot;avisos&quot;&gt;Avisos&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Edição de encerramento do ano:&lt;/strong&gt; 16/12/2026, das 19h às 22h, na FLEXFIBRA Porto Alegre (Av. Baltazar de Oliveira Garcia, 830, Loja 8 – Rubem Berta, Porto Alegre). Pauta curta, para sobrar tempo de confraternização com a comunidade. A pauta ainda pode mudar até a véspera do evento.&lt;/li&gt;
+  &lt;li&gt;Respeite a privacidade dos participantes.&lt;/li&gt;
+  &lt;li&gt;Os meetups nunca são gravados. Queremos todos à vontade para participar e discutir os assuntos programados, de forma anônima se assim o desejarem.&lt;/li&gt;
+  &lt;li&gt;Entrem no grupo do Whatsapp “&lt;a href=&quot;https://chat.whatsapp.com/I9OKdMexmXVBQMHEPb2Uyp&quot; target=&quot;_blank&quot;&gt;BitdevsPOA&lt;/a&gt;” para receberem novidades sobre o grupo e serem notificados dos próximos encontros!&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=gCgdCgyHFqw&amp;amp;list=PLfdR3_dt2rbexb-ohbaLLzAuNAp7Ypt8u&quot; target=&quot;_blank&quot;&gt;Curso de Bitcoin do Edil&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;agradecimentos&quot;&gt;Agradecimentos&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Agradecemos à FLEXFIBRA Porto Alegre por ceder gratuitamente o espaço, à &lt;a href=&quot;https://vinteum.org&quot; target=&quot;_blank&quot;&gt;Vinteum&lt;/a&gt; pelo apoio e à &lt;a href=&quot;https://gobtc.com.br&quot; target=&quot;_blank&quot;&gt;GoBTC&lt;/a&gt; pela organização e divulgação do evento.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;cronograma&quot;&gt;Cronograma&lt;/h2&gt;
+
+&lt;h3 id=&quot;aquecimento&quot;&gt;Aquecimento&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf&quot; target=&quot;_blank&quot;&gt;IA acha fraquezas na criptografia em uso, e governo dos EUA diz que não há ameaça imediata&lt;/a&gt; - Em 02/12/2026, o Escritório do Diretor Nacional de Cibersegurança (ONCD), a NSA e a CISA disseram que empresas americanas de IA revelaram descobertas que afetam a segurança de parte da criptografia em uso, avaliaram que elas não representam ameaça imediata e generalizada e pediram que governo e indústria acelerem a atualização da infraestrutura digital, citando a Ordem Executiva 14412, de junho, que acelera a transição para a criptografia pós-quântica, e, em 05/12, &lt;a href=&quot;https://www.anthropic.com/news/joint-statement-cryptography&quot; target=&quot;_blank&quot;&gt;Anthropic e OpenAI confirmaram&lt;/a&gt; que seus pesquisadores, testando modelos ainda não lançados, acharam fraquezas na matemática de parte da criptografia que protege a internet, sem divulgar quais, e afirmaram que os achados não afetam os padrões pós-quânticos do NIST.&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://github.com/rbitcoin-org/rbitcoin/releases/tag/v0.10.1&quot; target=&quot;_blank&quot;&gt;Nós de Bitcoin escritos por IA: rbitcoin 0.10 e exnode&lt;/a&gt; - O rbitcoin, full node em Rust cujo código próprio é escrito por IA, lançou a v0.10.0 em 29/11/2026 e, na v0.10.1, de 03/12, corrigiu um comportamento em que uma transação de taxa zero substituía outra de taxa zero, enquanto Bruno Garcia &lt;a href=&quot;https://bitcoinops.org/en/newsletters/2026/12/11/&quot; target=&quot;_blank&quot;&gt;anunciou o exnode&lt;/a&gt;, full node experimental em Elixir construído sobre a libbitcoinkernel do Bitcoin Core 32.1, que ele descreve como em grande parte gerado por IA e não pronto para produção.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;bitcoin-l1&quot;&gt;Bitcoin L1&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338&quot; target=&quot;_blank&quot;&gt;Nove desenvolvedores de Bitcoin priorizam assinaturas pós-quânticas e propõem o desenho da migração&lt;/a&gt; - Em 03/12/2026, &lt;a href=&quot;https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166&quot; target=&quot;_blank&quot;&gt;nove desenvolvedores declararam&lt;/a&gt;, como indivíduos, que assinaturas pós-quânticas passam a ser sua prioridade máxima, citando as descobertas mencionadas pelo governo dos EUA e afirmando não conhecer ataque concreto, com propostas prometidas até o fim de janeiro de 2027, e, em 07/12, dez desenvolvedores, os nove e mais um, publicaram um desenho de alto nível: um novo tipo de saída que compromete a raiz de uma árvore Merkle de scripts, no estilo do P2MR, com folhas de assinatura pós-quântica SHRINCS (sozinha ou híbrida com P-521 e secp256k1) e folhas de curva elíptica P-521 que um soft fork posterior poderia desativar.&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://github.com/bitcoin/bips/pull/2407&quot; target=&quot;_blank&quot;&gt;SHRINCS vira proposta de BIP, e o BIP-360 segue em rascunho&lt;/a&gt; - Em 10/12/2026 foi aberto o PR de BIP do SHRINCS, esquema de assinatura baseado em hash e semi-stateful, ainda em revisão, enquanto o &lt;a href=&quot;https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki&quot; target=&quot;_blank&quot;&gt;BIP-360 (P2MR)&lt;/a&gt;, que remove o key path do Taproot mas não traz assinatura pós-quântica própria, segue como Draft, com outras propostas de assinatura pós-quântica (ML-DSA) também abertas sem merge.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3 id=&quot;segurança&quot;&gt;Segurança&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://x.com/Ledger/status/2131323321278943706&quot; target=&quot;_blank&quot;&gt;Ledger manda mover fundos de contas Taproot assinadas com app Bitcoin antigo&lt;/a&gt; - Em 11/12/2026, depois de &lt;a href=&quot;https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668&quot; target=&quot;_blank&quot;&gt;alerta do desenvolvedor Robert Clarke&lt;/a&gt; sobre endereços bc1p esvaziados, a Ledger orientou quem usa Taproot e já enviou bitcoin de um endereço com app Bitcoin anterior à 2.6.0 a tratar a conta inteira como potencialmente em risco, atualizar o app e mover os fundos para uma seed nova ou, no mínimo, para outra conta ou endereço bc1q, já que o endereço seguinte da mesma conta Taproot não basta, informando que a frase de recuperação não é afetada e que contas SegWit, legacy e Taproot que só receberam não correm risco, sem divulgar a causa técnica.&lt;/li&gt;
+  &lt;li&gt;&lt;a href=&quot;https://github.com/bitcoin/bips/pull/2411&quot; target=&quot;_blank&quot;&gt;Anti-exfil vira proposta de BIP&lt;/a&gt; - Em 11/12/2026 foram abertos os PRs de BIP de assinatura anti-exfil para BIP340 e ECDSA e dos &lt;a href=&quot;https://github.com/bitcoin/bips/pull/2412&quot; target=&quot;_blank&quot;&gt;campos de PSBT correspondentes&lt;/a&gt;, protocolo em que o software da carteira contribui com aleatoriedade para o nonce de cada assinatura e confere o resultado, para impedir que um dispositivo de assinatura comprometido vaze a seed por assinaturas que verificam normalmente.&lt;/li&gt;
+&lt;/ul&gt;</content><author><name></name></author><summary type="html">Avisos</summary></entry><entry><title type="html">Seminário Socrático 019</title><link href="https://poabitdevs.org/2026-11-25-socratic-seminar-019" rel="alternate" type="text/html" title="Seminário Socrático 019" /><published>2026-11-25T00:00:00+00:00</published><updated>2026-11-25T00:00:00+00:00</updated><id>https://poabitdevs.org/socratic-seminar-019</id><content type="html" xml:base="https://poabitdevs.org/2026-11-25-socratic-seminar-019">&lt;h2 id=&quot;avisos&quot;&gt;Avisos&lt;/h2&gt;
 
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Data e local confirmados:&lt;/strong&gt; 25/11/2026, das 19h às 22h, no SENGE (Av. Érico Veríssimo, 960 – Menino Deus, Porto Alegre), Sala 42, 4º andar. A pauta ainda pode mudar até a véspera do evento — deixe sua sugestão de notícia (com link) na &lt;a href=&quot;https://github.com/poabitdevs/poabitdevs.org/issues/51&quot; target=&quot;_blank&quot;&gt;issue de sugestões de Novembro/2026&lt;/a&gt;.&lt;/li&gt;
@@ -483,90 +520,4 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;a href=&quot;https://insider.btcpp.dev/p/sphincs&quot;&gt;Roasbeef post-quantum signature scheme&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;https://github.com/douglaz/wskdf&quot;&gt;Weak, Slow, Key Derivation Function&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</content><author><name></name></author><summary type="html">Avisos</summary></entry><entry><title type="html">Seminário Socrático 010</title><link href="https://poabitdevs.org/2025-07-24-socratic-seminar-010" rel="alternate" type="text/html" title="Seminário Socrático 010" /><published>2025-07-24T00:00:00+00:00</published><updated>2025-07-24T00:00:00+00:00</updated><id>https://poabitdevs.org/socratic-seminar-010</id><content type="html" xml:base="https://poabitdevs.org/2025-07-24-socratic-seminar-010">&lt;h2 id=&quot;avisos&quot;&gt;Avisos&lt;/h2&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Respeite a privacidade dos participantes.&lt;/li&gt;
-  &lt;li&gt;Os meetups nunca são gravados. Queremos todos a vontade para participar e discutir os assuntos programados, de forma anônima se assim o desejarem.&lt;/li&gt;
-  &lt;li&gt;Entrem no grupo do Whatsapp “&lt;a href=&quot;https://chat.whatsapp.com/I9OKdMexmXVBQMHEPb2Uyp&quot;&gt;BitdevsPOA&lt;/a&gt;” para ajudar na curadoria dos encontros!&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=gCgdCgyHFqw&amp;amp;list=PLfdR3_dt2rbexb-ohbaLLzAuNAp7Ypt8u&quot;&gt;Curso de Bitcoin do Edil&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2 id=&quot;agradecimentos&quot;&gt;Agradecimentos&lt;/h2&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;Agradecemos a &lt;a href=&quot;https://vinteum.org&quot;&gt;Vinteum&lt;/a&gt; por patrocinar o local, as comidas e bebidas e &lt;a href=&quot;https://gobtc.com.br&quot;&gt;GoBTC&lt;/a&gt; pela divulgação do evento.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h2 id=&quot;cronograma&quot;&gt;Cronograma&lt;/h2&gt;
-
-&lt;h3 id=&quot;aquecimento&quot;&gt;Aquecimento&lt;/h3&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/ipms-io/nlightning&quot;&gt;NLightning&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://x.com/PhoenixWallet/status/1932132318514184481&quot;&gt;Phoenixd suportada como backend no BTCPay&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://ashigaru.rs/news/announcement-whirlpool/&quot;&gt;Zerolink coinjoin coordinator - Whirlpool is back&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://xcancel.com/ElectrumWallet/status/1933909910011453631&quot;&gt;Electrum 4.6 features submarine swaps over Nostr&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://x.com/jack/status/1941989435962212728&quot;&gt;bitch@&lt;/a&gt;
-    &lt;ul&gt;
-      &lt;li&gt;&lt;a href=&quot;https://x.com/Bitcoin_Devs/status/1946961429363327053&quot;&gt;Bitchat explained simply&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3 id=&quot;bitcoin-l1&quot;&gt;Bitcoin L1&lt;/h3&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/bitcoin/bitcoin/pull/32406&quot;&gt;Policy: uncap datacarrier by default (OP_RETURN drama ends?)&lt;/a&gt;
-Bitcoin Core has merged PR #32406 which updates relay policy to:
-    &lt;ul&gt;
-      &lt;li&gt;uncap the OP_RETURN data size limit, previously set to 80 bytes&lt;/li&gt;
-      &lt;li&gt;allow multiple OP_RETURN outputs in a single transaction&lt;/li&gt;
-      &lt;li&gt;marks &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-datacarrier&lt;/code&gt; and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;-datacarriersize&lt;/code&gt; options as deprecated (but does not remove them)&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;Tx passando com 0.1 sat/vB
-    &lt;ul&gt;
-      &lt;li&gt;&lt;a href=&quot;https://xcancel.com/ottosch_/status/1935712233230639176&quot;&gt;FREE SAMOURAI&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&quot;https://xcancel.com/mononautical/status/1936223502446522613&quot;&gt;Degent&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://x.com/spark/status/1940168641301119094&quot;&gt;Wallet of Satoshi x Spark (&quot;self-custodial&quot;)&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://x.com/niftynei/status/1940853386951393623&quot;&gt;BTC++ Insider Edition 📰&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://s3.us-east-1.amazonaws.com/1a1z.com/files/1A1z+-+Running+Bitcoin+-+Client+Comparison.pdf&quot;&gt;Running Bitcoin - From Core to Code: A Comparison of Clients&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://delvingbitcoin.org/t/witnessless-sync-for-pruned-nodes/1742&quot;&gt;Witnessless Sync for Pruned Nodes&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://spiralbtc.substack.com/p/the-scroll-4-intersection-attacks&quot;&gt;The Scroll #4: Intersection Attacks on CoinJoin Anonymity&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3 id=&quot;lightning-and-l2&quot;&gt;Lightning and L2&lt;/h3&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://delvingbitcoin.org/t/garbled-circuits-and-bitvm3/1773&quot;&gt;Garbled circuits and BitVM3&lt;/a&gt;
-    &lt;ul&gt;
-      &lt;li&gt;&lt;a href=&quot;https://bitvm.org/bitvm3.pdf&quot;&gt;BitVM3&lt;/a&gt;&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/lightning/bolts/pull/1110&quot;&gt;Peer storage&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3 id=&quot;mining&quot;&gt;Mining&lt;/h3&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://delvingbitcoin.org/t/non-confiscatory-transaction-weight-limit/1732&quot;&gt;Non-confiscatory transaction weight limit&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://bitcoinops.org/en/newsletters/2025/06/20/#stratum-v2-stark-proof-demo&quot;&gt;Stratum v2 STARK proof demo&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://x.com/StratumV2/status/1933191370123993478&quot;&gt;How Stratum V2 Increases Mining Profitability&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3 id=&quot;quantum-computing&quot;&gt;Quantum Computing&lt;/h3&gt;
-
-&lt;ul&gt;
-  &lt;li&gt;&lt;a href=&quot;https://groups.google.com/g/bitcoindev/c/jr1QO95k6Uc&quot;&gt;Martin Habovštiak: Hashed keys are actually fully quantum secure&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://groups.google.com/g/bitcoindev/c/uUK6py0Yjq0&quot;&gt;Jameson Lopp: Against Allowing Quantum Recovery of Bitcoin&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://groups.google.com/g/bitcoindev/c/LpWOcXMcvk8&quot;&gt;Tadge Dryja: Post-Quantum commit / reveal Fawkescoin variant as a soft fork&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://x.com/Bitcoin_Devs/status/1929509963115667569&quot;&gt;Bitcoin-dev project: Bitcoin and Quantum Computing&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://groups.google.com/g/bitcoindev/c/5Ff0jdQPofo&quot;&gt;Bas Westerbaan: jpeg resistance of various post-quantum signature schemes&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3 id=&quot;releases&quot;&gt;Releases&lt;/h3&gt;
-
-&lt;p&gt;&lt;a href=&quot;https://github.com/vinteumorg/Floresta/releases/tag/v0.8.0&quot;&gt;floresta 0.8.0&lt;/a&gt;&lt;/p&gt;</content><author><name></name></author><summary type="html">Avisos</summary></entry></feed>
+&lt;/ul&gt;</content><author><name></name></author><summary type="html">Avisos</summary></entry></feed>
