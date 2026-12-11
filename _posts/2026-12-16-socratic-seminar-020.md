@@ -15,7 +15,7 @@ luma: https://luma.com/bsjqkjd4
 
 ## Agradecimentos
 
-- Agradecemos à FLEXFIBRA Porto Alegre pelo espaço, à [Vinteum](https://vinteum.org){:target="_blank"} pelo apoio e à [GoBTC](https://gobtc.com.br){:target="_blank"} pela organização e divulgação do evento.
+- Agradecemos à FLEXFIBRA Porto Alegre por ceder gratuitamente o espaço, à [Vinteum](https://vinteum.org){:target="_blank"} pelo apoio e à [GoBTC](https://gobtc.com.br){:target="_blank"} pela organização e divulgação do evento.
 
 ## Cronograma
 
