@@ -7,7 +7,7 @@ luma: https://luma.com/bsjqkjd4
 
 ## Avisos
 
-- **Edição de encerramento do ano:** 16/12/2026, das 19h às 22h, na FLEXFIBRA Porto Alegre (Av. Baltazar de Oliveira Garcia, 830, Loja 8 – Rubem Berta, Porto Alegre). Pauta curta, para sobrar tempo de confraternização com a comunidade. A pauta ainda pode mudar até a véspera do evento.
+- **Edição de encerramento do ano:** 16/12/2026, das 19h às 22h, na [FLEXFIBRA Porto Alegre](https://www.flexfibra.com.br){:target="_blank"} (Av. Baltazar de Oliveira Garcia, 830, Loja 8 – Rubem Berta, Porto Alegre). Pauta curta, para sobrar tempo de confraternização com a comunidade. A pauta ainda pode mudar até a véspera do evento.
 - Respeite a privacidade dos participantes.
 - Os meetups nunca são gravados. Queremos todos à vontade para participar e discutir os assuntos programados, de forma anônima se assim o desejarem.
 - Entrem no grupo do Whatsapp "[BitdevsPOA](https://chat.whatsapp.com/I9OKdMexmXVBQMHEPb2Uyp){:target="_blank"}" para receberem novidades sobre o grupo e serem notificados dos próximos encontros!
@@ -15,7 +15,7 @@ luma: https://luma.com/bsjqkjd4
 
 ## Agradecimentos
 
-- Agradecemos à FLEXFIBRA Porto Alegre por ceder gratuitamente o espaço, à [Vinteum](https://vinteum.org){:target="_blank"} pelo apoio e à [GoBTC](https://gobtc.com.br){:target="_blank"} pela organização e divulgação do evento.
+- Agradecemos à [FLEXFIBRA Porto Alegre](https://www.flexfibra.com.br){:target="_blank"} por ceder gratuitamente o espaço, à [Vinteum](https://vinteum.org){:target="_blank"} pelo apoio e à [GoBTC](https://gobtc.com.br){:target="_blank"} pela organização e divulgação do evento.
 
 ## Cronograma
 
